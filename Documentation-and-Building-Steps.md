@@ -1,4 +1,4 @@
-# Documentation and Building Steps
+
 
 ## Usage
 Firstly, set the CLI window display size to 120x40 (some users might need to use 121x41 depending on the windows version)
